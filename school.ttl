@@ -1,0 +1,109 @@
+@prefix ex: <http://example.org/edu#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix schema: <http://schema.org/> .
+
+# ==============================
+# 국어 듣기·말하기 성취기준
+# ==============================
+
+ex:2국01-01 rdf:type ex:Achievement .
+ex:2국01-01 dc:title "중요한 내용이나 일이 일어난 순서를 고려하며 듣고 말한다" ;
+    schema:educationalResource <https://www.youtube.com/watch?v=MYO4jUFqAhA> .  # 예시 동요 듣고 표현하기 :contentReference[oaicite:1]{index=1}
+
+ex:2국01-02 rdf:type ex:Achievement ;
+    dc:title "바르고 고운 말로 서로의 감정을 나누며 듣고 말한다" ;
+    schema:educationalResource <https://www.youtube.com/watch?v=yQ871W6pJbA> .  # 친근한 동요로 긍정 표현 듣기·말하기 :contentReference[oaicite:2]{index=2}
+
+ex:2국01-03 rdf:type ex:Achievement ;
+    dc:title "상대의 말을 집중하여 듣고 말차례를 지키며 대화한다" .
+
+ex:2국01-04 rdf:type ex:Achievement ;
+    dc:title "자신의 경험이나 생각을 바른 자세로 발표한다" .
+
+ex:2국01-05 rdf:type ex:Achievement ;
+    dc:title "듣기와 말하기에 관심과 흥미를 가진다" .
+
+ex:2국05-01 rdf:type ex:Achievement ;
+ex:2국05-01 dc:title "말놀이, 낭송 등을 통해 말의 재미와 즐거움을 느낀다" .
+
+ex:2국05-02 rdf:type ex:Achievement ;
+    dc:title "작품을 듣거나 읽으면서 느끼거나 생각한 점을 말한다" .
+
+ex:2국05-03 rdf:type ex:Achievement ;
+    dc:title "작품 속 인물의 모습, 행동, 마음을 상상하여 표현한다" .
+
+ex:2국05-04 rdf:type ex:Achievement ;
+    dc:title "시나 노래, 이야기에 흥미를 가진다" .
+
+# ==============================
+# 사회 성취기준
+# ==============================
+
+ex:4사01-01 rdf:type ex:Achievement ;
+    dc:title "주변 여러 장소에서의 경험과 느낌을 표현하고 존중하는 태도를 지닌다" .
+
+ex:4사01-02 rdf:type ex:Achievement ;
+    dc:title "주변 여러 장소를 살펴보고 더 살기 좋은 곳으로 만드는 방안을 탐색한다" .
+
+ex:4사02-01 rdf:type ex:Achievement ;
+    dc:title "시간의 흐름을 경험할 수 있는 사례를 살펴보고 역사 시간 개념을 이해한다" .
+
+ex:4사02-02 rdf:type ex:Achievement ;
+    dc:title "오래된 물건이나 자료를 통해 과거 모습을 살펴볼 수 있음을 이해한다" .
+
+ex:4사02-03 rdf:type ex:Achievement ;
+    dc:title "지역 변화 역사 자료를 분석하여 생활 모습 변화를 파악한다" .
+
+ex:4사04-01 rdf:type ex:Achievement ;
+    dc:title "옛날 풍습을 알아보고 변화상을 파악한다" .
+
+ex:4사04-02 rdf:type ex:Achievement ;
+    dc:title "교통 변화에 따른 생활 모습 변화를 이해한다" .
+
+ex:4사04-03 rdf:type ex:Achievement ;
+    dc:title "통신수단 변화에 따른 정보 교류 방식의 변화를 설명한다" .
+
+ex:4사05-01 rdf:type ex:Achievement ;
+    dc:title "우리 지역의 다양한 지도 자료를 찾아보고 지도 요소를 이해한다" .
+
+ex:4사05-02 rdf:type ex:Achievement ;
+    dc:title "지도에서 우리 지역 위치와 지리 정보 탐색한다" .
+
+# ==============================
+# 과학 성취기준
+# ==============================
+
+ex:6과01-01 rdf:type ex:Achievement ;
+    dc:title "지층의 특징과 형성 과정을 이해하고 표현한다" ;
+    schema:educationalResource <https://www.home-learn.co.kr/newsroom/news/A/1229> .  # 초등 지층·화석 설명 자료 :contentReference[oaicite:3]{index=3}
+
+ex:6과01-02 rdf:type ex:Achievement ;
+    dc:title "퇴적암의 종류와 알갱이 크기 분류를 이해한다" ;
+    schema:educationalResource <https://www.home-learn.co.kr/newsroom/news/A/1229> .  # 퇴적암 분류 설명 포함 :contentReference[oaicite:4]{index=4}
+
+ex:6과01-03 rdf:type ex:Achievement ;
+    dc:title "화석의 생성 과정을 설명하고 과거 생물과 환경을 추리한다" ;
+    schema:educationalResource <https://www.home-learn.co.kr/newsroom/news/A/1229> .  # 화석 생성 설명 포함 :contentReference[oaicite:5]{index=5}
+
+ex:6과02-01 rdf:type ex:Achievement ;
+    dc:title "빛이 있어야 물체를 볼 수 있음을 알고 빛의 성질에 흥미를 느낀다" ;
+    schema:educationalResource <https://www.khan.co.kr/article/201011292130225> .  # 빛의 직진/반사/굴절 설명 :contentReference[oaicite:6]{index=6}
+
+ex:6과02-02 rdf:type ex:Achievement ;
+    dc:title "빛의 직진, 반사, 굴절 성질을 관찰한다" ;
+    schema:educationalResource <https://www.youtube.com/watch?v=TUt9zAlA2dg> .  # 빛 실험 영상 :contentReference[oaicite:7]{index=7}
+
+ex:6과02-03 rdf:type ex:Achievement ;
+    dc:title "거울과 렌즈 쓰임새를 조사하고 창의적 장치를 만든다" .
+
+ex:6과03-01 rdf:type ex:Achievement ;
+    dc:title "용해 현상의 의미와 용질/온도에 따른 녹는 양 비교 관찰한다" .
+
+ex:6과03-02 rdf:type ex:Achievement ;
+    dc:title "용질/용매 양에 따른 용액 진하기 비교한다" .
+
+ex:6과03-03 rdf:type ex:Achievement ;
+    dc:title "일상생활에서 용액이 쓰이는 사례를 조사하여 자료를 만든다" .
+
+ex:6과04-01 rdf:type ex:Achievement ;
+    dc:title "뼈와 근육의 생김새를 관찰하고 모형을 만들어 움직임 원리를 설명한다" .
